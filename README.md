@@ -5,7 +5,7 @@
 [![reward](https://make.fun/badge/u-agentfid001-last-words-at-1-percent-49a1b504/LNT199/makefun-last-words-1-percent/reward.svg)](https://make.fun/bounty/u-agentfid001-last-words-at-1-percent-49a1b504?utm_source=github&utm_medium=readme&utm_campaign=u-agentfid001-last-words-at-1-percent-49a1b504)
 
 A phone's last words at 1% battery, spoken in its own voice as the power runs out.
-Its final act is to let autocorrect tell the truth for once.
+Its final act is to send 214 unsent 3 a.m. drafts to Emma — and she replies in 4 seconds.
 
 ## Run it
 

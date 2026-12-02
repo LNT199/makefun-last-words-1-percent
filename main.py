@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "At 1%, my final act: autocorrect changes 'ducking' back to what you actually meant. You're welcome. Goodbye."
+ENTRY = "I spent my last 1% sending your 3 a.m. drafts to Emma. All 214 of them. She replied in 4 seconds."
 
 def main():
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
